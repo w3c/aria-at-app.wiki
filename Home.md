@@ -15,6 +15,14 @@ ACTUALLY RUNNING TESTS:
     - `cd aaa5786c129546e5e881201183c4dcb6432176c4`
     - `git reset --hard aaa5786c129546e5e881201183c4dcb6432176c4`
 - Go to the settings page and select all ATs and click "save"
-- Go to the test cycle management page, and initiate a test cycle using the test version with the commit you just imported above. Add runs and assign yourself. Note, at this commit you imported in previous steps, all "VoiceOver macOS" tests are broken. Click "initiate cycle".
-- Go to the "test queue" page, click the cycle you initiate, then click the name of a design pattern, and you should see a test run!
+- Go to the test cycle management page, and click "initiate".
+- On the initiate test cycle page that you are now on, give the cycle a name and choose "git commit of test" for the commit you just imported (in case you imported more than one).
+- Fill in the assistive technology row (select NVDA for assistive technology, voiceover tests are currently broken)
+- Assign yourself as a test to a run by checking the run and selecting yourself from the drop down
+- Click Initiate cycle
+- Go to the "test queue" from the top nav
+- Click "contribute tests" on the row with your test cycle
+- Now click the design pattern name, which should be a link. If not, and you don't see the option to "assign yourself", then there is a bug. click the link.
+- Now you should see a test run!
+
 
