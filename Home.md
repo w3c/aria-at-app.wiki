@@ -14,5 +14,7 @@ ACTUALLY RUNNING TESTS:
     - `git clone git@github.com:w3c/aria-at.git aaa5786c129546e5e881201183c4dcb6432176c4`
     - `cd aaa5786c129546e5e881201183c4dcb6432176c4`
     - `git reset --hard aaa5786c129546e5e881201183c4dcb6432176c4`
-- Go to the test cycle management page, and initiate a test cycle using the test version with the commit you just imported above. Add runs and assign yourself. At this commit, all "VoiceOver macOS" tests are broken.
+- Go to the settings page and select all ATs and click "save"
+- Go to the test cycle management page, and initiate a test cycle using the test version with the commit you just imported above. Add runs and assign yourself. Note, at this commit you imported in previous steps, all "VoiceOver macOS" tests are broken. Click "initiate cycle".
+- Go to the "test queue" page, click the cycle you initiate, then click the name of a design pattern, and you should see a test run!
 
