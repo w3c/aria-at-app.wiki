@@ -11,9 +11,11 @@ ACTUALLY RUNNING TESTS:
 - Run: `yarn db-import-tests:dev -c aaa5786c129546e5e881201183c4dcb6432176c4`
     - This puts test metadata in the databsae
 - Make a directory called "aria-at-tests" next to the "aria-at-report" repository, and go into in. Then run:
-    - `git clone git@github.com:w3c/aria-at.git aaa5786c129546e5e881201183c4dcb6432176c4`
-    - `cd aaa5786c129546e5e881201183c4dcb6432176c4`
-    - `git reset --hard aaa5786c129546e5e881201183c4dcb6432176c4`
+    ```
+    git clone git@github.com:w3c/aria-at.git aaa5786c129546e5e881201183c4dcb6432176c4
+    cd aaa5786c129546e5e881201183c4dcb6432176c4
+    git reset --hard aaa5786c129546e5e881201183c4dcb6432176c4
+    ```
 - Go to the settings page and select all ATs and click "save"
 - Go to the test cycle management page, and click "initiate".
 - On the initiate test cycle page that you are now on, give the cycle a name and choose "git commit of test" for the commit you just imported (in case you imported more than one).
