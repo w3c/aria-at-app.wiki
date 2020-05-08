@@ -8,13 +8,13 @@ SIGNING UP FOR THE FIRST TIME:
 - After you get your server running for the first time, you will have to click the "sign up" button and approve the github app, THEN the "log out button", THEN the "log in" button to see all functionalities.
 
 ACTUALLY RUNNING TESTS:
-- Run: `yarn db-import-tests:dev -c aaa5786c129546e5e881201183c4dcb6432176c4`
+- Run: `yarn db-import-tests:dev -c ff1ed8a347dfc5ca7be47fa8620cfac681af0439`
     - This puts test metadata in the databsae
 - Make a directory called "aria-at-tests" next to the "aria-at-report" repository, and go into in. Then run:
     ```
-    git clone git@github.com:w3c/aria-at.git aaa5786c129546e5e881201183c4dcb6432176c4
-    cd aaa5786c129546e5e881201183c4dcb6432176c4
-    git reset --hard aaa5786c129546e5e881201183c4dcb6432176c4
+    git clone git@github.com:w3c/aria-at.git ff1ed8a347dfc5ca7be47fa8620cfac681af0439
+    cd ff1ed8a347dfc5ca7be47fa8620cfac681af0439
+    git reset --hard ff1ed8a347dfc5ca7be47fa8620cfac681af0439
     ```
 - Go to the settings page and select all ATs and click "save"
 - Go to the test cycle management page, and click "initiate".
