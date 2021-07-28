@@ -12,6 +12,8 @@ URL: [aria-at-app-sandbox.bocoup.com](https://aria-at-app-sandbox.bocoup.com)
 
 The sandbox environment is a hosted version of the [`develop`](https://github.com/w3c/aria-at-app/tree/develop) branch. The sandbox has no uptime guarantees and is deployed on a best-effort basis. Data may be deleted at any time in the sandbox environment.
 
+More information on the [Sandbox Environment](https://github.com/w3c/aria-at-app/wiki/Sandbox-Environment) page.
+
 ### Staging
 
 URL: [aria-at-staging.w3.org](https://aria-at-staging.w3.org)
