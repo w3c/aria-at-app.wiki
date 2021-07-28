@@ -17,6 +17,6 @@ Since access to sandbox is governed by a specific Github group there is an alter
 2. Sign in with GitHub
 
 ### For Admin Access
-1. Add ?fakeRole=admin to the end of the sandbox url: [https://aria-at-app-sandbox.bocoup.com/?fakeRole=tester](https://aria-at-app-sandbox.bocoup.com/?fakeRole=tester)
+1. Add ?fakeRole=admin to the end of the sandbox url: [https://aria-at-app-sandbox.bocoup.com/?fakeRole=admin](https://aria-at-app-sandbox.bocoup.com/?fakeRole=admin)
 2. Sign in with GitHub
 
