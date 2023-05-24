@@ -239,7 +239,7 @@ The following columns have been added to this table:
 
 4. Based on previous discussions (though not on the critical path), there could be some benefit in tracking the actions happening throughout the system; this could help for reverting changes, accountability checks or just some general reporting use case. The granularity of what could or should be tracked is another discussion.
 
-   - What’s been proposed is a table called Audit. The columns would be:
+   - What’s been proposed is a table called **Audit**. The columns would be:
 
      - id (int)
      - event (text)
