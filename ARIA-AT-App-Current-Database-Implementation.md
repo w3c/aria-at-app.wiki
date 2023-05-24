@@ -1,6 +1,6 @@
 # ARIA-AT App Database Implementation
 
-Last Edited: May 24, 2023
+_Last Edited: May 24, 2023_
 
 _This document describes the current state of the ARIA-AT App’s database, as at the last edited date. This includes information on the entities, their columns, relationships and any other relevant information or considerations._
 
