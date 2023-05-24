@@ -126,7 +126,7 @@ Stores data on the user roles being used in the system
 
 ### TestPlanReport
 
-Stores data on test plan reports in the system, which is primarily used to indicate the overall state of an individual report covering a unique combination of a [Test Plan Version](https://docs.google.com/document/d/151x2eQoiRN1qiJz9UevknXIAizv8jhv0-h-vU3nSTos/edit#heading=h.9lysc6rpx0jn) and its associated [At](https://docs.google.com/document/d/151x2eQoiRN1qiJz9UevknXIAizv8jhv0-h-vU3nSTos/edit#heading=h.mkjrntjv36of) and [Browser](https://docs.google.com/document/d/151x2eQoiRN1qiJz9UevknXIAizv8jhv0-h-vU3nSTos/edit#heading=h.hzzubc2ka0ej).
+Stores data on test plan reports in the system, which is primarily used to indicate the overall state of an individual report covering a unique combination of a [Test Plan Version](#TestPlanVersion) and its associated [At](#At) and [Browser](#Browser).
 
 **Columns**
 
