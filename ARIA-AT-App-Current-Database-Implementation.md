@@ -2,13 +2,15 @@
 
 Last Edited: May 24, 2023
 
-_This document aims to describe the current state of the ARIA-AT App’s database, as at the last edited date. This includes information on the entities, their columns, relationships and any other relevant information or considerations._
+_This document describes the current state of the ARIA-AT App’s database, as at the last edited date. This includes information on the entities, their columns, relationships and any other relevant information or considerations._
 
 ## Relevant Links:
 
 - [Working Mode (WM)](https://github.com/w3c/aria-at/wiki/Working-Mode)
 
 ## Entity Relationship Diagram
+
+![ARIA-AT-App Database Diagram. Details on the entities and relationships follow this image.](https://github.com/w3c/aria-at-app/assets/7191577/d8825e03-f5ab-4ecf-a374-f4bba2d13f62)
 
 ## Entities
 
