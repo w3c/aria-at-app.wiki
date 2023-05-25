@@ -224,7 +224,7 @@ The following columns have been added to this table:
      - What happens when a new Test Plan Report is introduced to the Test Queue, while a Test Plan is already under review in the CANDIDATE phase, but there's a need for it to be included in that Test Plan?
      - What happens when a new Test Plan Version is added and should be considered in place of an existing Test Plan Report attached to an older Test Plan Version, that's already in the `CANDIDATE` phase?
      - What happens when a new AT version is added and should be considered for the results tied to a Test Plan that's already under review in the CANDIDATE phase?
-     - What happens when a new Test Plan should be started, after being in a RECOMMENDED phase? Is this "refreshed" or is this a completely new instance and the older one can be "archived"?
+     - What happens when a Test Plan should be drafted, after being in a `RECOMMENDED` phase? Is this _"refreshed"_ or is this a new instance, and so, the older one can be _"archived"_?
 
    - Some thoughts on these questions:
 
