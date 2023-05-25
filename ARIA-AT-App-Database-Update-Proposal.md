@@ -221,14 +221,14 @@ The following columns have been added to this table:
 
    - The following questions being discussed by the CG raises concerns on where it should be placed:
 
-     - What happens when a new Test Plan Report is introduced to the Test Queue, while a Test Plan is already under review in the CANDIDATE phase, but there's a need for it to be included in that Test Plan?
+     - What happens when a new Test Plan Report is introduced to the Test Queue, while a Test Plan is already under review in the `CANDIDATE` phase, but there's a need for it to be included in that Test Plan?
      - What happens when a new Test Plan Version is added and should be considered in place of an existing Test Plan Report attached to an older Test Plan Version, that's already in the `CANDIDATE` phase?
-     - What happens when a new AT version is added and should be considered for the results tied to a Test Plan that's already under review in the CANDIDATE phase?
+     - What happens when a new AT version is added and should be considered for the results tied to a Test Plan that's already under review in the `CANDIDATE` phase?
      - What happens when a Test Plan should be drafted, after being in a `RECOMMENDED` phase? Is this _"refreshed"_ or is this a new instance, and so, the older one can be _"archived"_?
 
    - Some thoughts on these questions:
 
-     - If the phase should be on [TestPlanGroup](#TestPlanGroup), this means that if a new [TestPlanReport](#TestPlanReport) is added for a Test Plan currently in CANDIDATE, this new Test Plan Report would be immediately considered as also being CANDIDATE. This would be an undercutting of the review process and potentially harmful for the credibility of the results being displayed.
+     - If the phase should be on [TestPlanGroup](#TestPlanGroup), this means that if a new [TestPlanReport](#TestPlanReport) is added for a Test Plan currently in `CANDIDATE`, this new Test Plan Report would be immediately considered as also being CANDIDATE. This would be an undercutting of the review process and potentially harmful for the credibility of the results being displayed.
      - If the phase were moved to [TestPlanGroup](#TestPlanGroup), and the user is forced to move the [TestPlanGroup](#TestPlanGroup) back to a DRAFT state if required when trying to add a newer version of a Test Plan Version, AT version or similar. Would this violate the WM?
 
 2. Using an arbitrary _reports_ array to keep track of the TestPlanReports would also allow for admins to slot in newer versions being tested, which replaces the older ones (or upgrade the older one where applicable)
