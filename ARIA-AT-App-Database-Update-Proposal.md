@@ -235,15 +235,15 @@ The following columns have been added to this table:
 
    - _Eg. Using x:y:z to mean atVersion:browserVersion:testPlanVersion, if we have \[1:1:1120, 1:2:1120, 2:1:1120], we could have a newer testPlanVersion enter to the queue as 1:2:2220 which would mean the array can now be defined as \[1:1:1120, 1:2:2220, 2:1:1120]_. This should remove the need of having to incorrectly derive which [TestPlanReport](#TestPlanReport) should be shown in this Test Plan Group.
 
-3. In regards to the [TestPlanGroup](#TestPlanGroup) table, can we think of it as “complete” when the recommendedStatusReachedAt timestamp is no longer null?
+3. In regards to the [TestPlanGroup](#TestPlanGroup) table, can we think of it as "complete" when the `recommendedStatusReachedAt` timestamp is no longer null?
 
-4. Based on previous discussions (though not on the critical path), there could be some benefit in tracking the actions happening throughout the system; this could help for reverting changes, accountability checks or just some general reporting use case. The granularity of what could or should be tracked is another discussion.
+4. Based on previous discussions (though not on the critical path), there could be some benefit in tracking the actions happening throughout the system; this could help for reverting changes, accountability checks or just some general reporting use case. The granularity of what events could or should be tracked is another discussion.
 
-   - What’s been proposed is a table called **Audit**. The columns would be:
+   - What’s been proposed is a table called **`Audit`**. The columns would be:
 
-     - id (int)
-     - event (text)
-     - metadata (json)
-     - eventDate (timestamp)
+     - `id` (int)
+     - `event` (text)
+     - `metadata` (json)
+     - `eventDate` (timestamp)
 
 5. Renaming some of these entities from what they are, to more closely align with the language used in the WM currently could be quite beneficial when interacting with readers of the WM and other stakeholders, but it’s hard to judge the effort of that refactor. As some items of the WM are still being discussed and defined, perhaps this isn't worth the effort?
