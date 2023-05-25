@@ -126,7 +126,7 @@ Stores data on the user roles being used in the system
 
 ### TestPlanReport
 
-Stores data on test plan reports in the system, which is primarily used to indicate the overall state of an individual report covering a unique combination of a [Test Plan Version](#TestPlanVersion) and its associated [At](#At) and [Browser](#Browser).
+Stores data on test plan reports in the system, which is primarily used to indicate the overall state of an individual report covering a unique combination of a [Test Plan Version](#TestPlanVersion) and its associated [At](#At) and [Browser](#Browser). A derived collection of TestPlanReports is what can be best considered as the WM's definition of a [Test Plan]()
 
 **Columns**
 
