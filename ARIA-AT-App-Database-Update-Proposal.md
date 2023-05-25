@@ -226,6 +226,11 @@ The following columns have been added to this table:
      - What happens when a new AT version is added and should be considered for the results tied to a Test Plan that's already under review in the `CANDIDATE` phase?
      - What happens when a Test Plan should be drafted, after being in a `RECOMMENDED` phase? Is this _"refreshed"_ or is this a new instance, and so, the older one can be _"archived"_?
 
+   - Generally, the questions are:
+
+     - What should happen when new versions are expected to be included in a Test Plan that's already under review past the DRAFT phase?
+     - What should happen when a new Test Plan, with an existing and `RECOMMENDED` version of that Test Plan, is newly drafted?
+
    - Some thoughts on these questions:
 
      - If the phase should be on [TestPlanGroup](#TestPlanGroup), this means that if a new [TestPlanReport](#TestPlanReport) is added for a Test Plan currently in `CANDIDATE`, this new Test Plan Report would be immediately considered as also being CANDIDATE. This would be an undercutting of the review process and potentially harmful for the credibility of the results being displayed.
