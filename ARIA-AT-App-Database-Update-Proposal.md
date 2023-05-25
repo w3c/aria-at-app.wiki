@@ -246,4 +246,4 @@ The following columns have been added to this table:
      - `metadata` (json)
      - `eventDate` (timestamp)
 
-5. Renaming some of these entities from what they are, to more closely align with the language used in the WM currently could be quite beneficial when interacting with readers of the WM and other stakeholders, but it’s hard to judge the effort of that refactor. As some items of the WM are still being discussed and defined, perhaps this isn't worth the effort?
+5. Renaming some of these entities from what they are, to more closely align with the language used in the WM currently could be quite beneficial when interacting with readers of the WM and other stakeholders, but it’s hard to judge the effort of that refactor. Especially when considering some items of the WM are still being discussed and defined, perhaps this isn't worth the effort?
