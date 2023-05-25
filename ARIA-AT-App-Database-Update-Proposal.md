@@ -26,7 +26,7 @@ This is a newly added table. Do note that even though the name here represents w
 
 We’ve gone along with this name because of the context within the database and our current naming scheme. Other possible names would have been _Example_, _Directory_, _Pattern_ or similar, but there may be additional utility to this table and the chance of it being extended further is possible. Additionally, when discussing a test plan in a public space, we don't expect it to be explicitly focused on this particular table.
 
-Current high stakes issues that would benefit from this change include, but are not limited to [w3c/aria-at-app#580](https://github.com/w3c/aria-at-app/issues/580) and [w3c/aria-at-app#581](https://github.com/w3c/aria-at-app/issues/581). This change is currently under review in [w3c/aria-at-app#620](https://github.com/w3c/aria-at-app/pull/620).
+Current issues that would benefit from this change include, but are not limited to [w3c/aria-at-app#580](https://github.com/w3c/aria-at-app/issues/580) and [w3c/aria-at-app#581](https://github.com/w3c/aria-at-app/issues/581). This change is currently under review in [w3c/aria-at-app#620](https://github.com/w3c/aria-at-app/pull/620).
 
 **Columns**
 
