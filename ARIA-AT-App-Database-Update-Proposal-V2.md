@@ -16,7 +16,7 @@ Generally, the structure of the database remains the same with what has been des
 
 ## Entity Relationship Diagram
 
-
+![ARIA-AT-App Database Proposal Diagram. Details on the entities, relationships and notes follow this image](https://github.com/w3c/aria-at-app/assets/7191577/d45365f6-e8a6-4e1e-99c5-9988dd2042dc)
 
 ## Changes to Entities
 
