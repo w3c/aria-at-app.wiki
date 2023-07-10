@@ -80,10 +80,6 @@ The following columns have been added to this table:
     <td>Foreign key identifier for a browser (<a href="#Browser">Browser</a>.id)</td>
   </tr>
   <tr>
-    <th>testPlanId (int) - FK</th>
-    <td>Foreign key identifier for a browser (<a href="#TestPlan">TestPlan</a>.id)</td>
-  </tr>
-  <tr>
     <th>vendorReviewStatus (text)</th>
     <td>An enumerated field which should only take IN_PROGRESS and READY, which represents a state of “readiness” when a test plan report has a CANDIDATE status</td>
   </tr>
