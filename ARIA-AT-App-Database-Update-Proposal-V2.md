@@ -200,9 +200,7 @@ The following columns have been added to this table:
 
 ## Notes and Questions
 
-1. In regards to the [TestPlanVersion](#TestPlanVersion) table, can we think of it as "complete" when the `recommendedPhaseReachedAt` timestamp is no longer null?
-
-2. Based on previous discussions (though not on the critical path), there could be some benefit in tracking the actions happening throughout the system; this could help for reverting changes, accountability checks or just some general reporting use case. The granularity of what events could or should be tracked is another discussion.
+1. Based on previous discussions (though not on the critical path), there could be some benefit in tracking the actions happening throughout the system; this could help for reverting changes, accountability checks or just some general reporting use case. The granularity of what events could or should be tracked is another discussion.
 
    - What’s been proposed is a table called **`Audit`**. The columns would be:
 
@@ -211,4 +209,4 @@ The following columns have been added to this table:
      - `metadata` (json)
      - `eventDate` (timestamp)
 
-3. Renaming some of these entities from what they are, to more closely align with the language used in the WM currently could be quite beneficial when interacting with readers of the WM and other stakeholders, but it’s hard to judge the effort of that refactor. Especially when considering some items of the WM are still being discussed and defined, perhaps this isn't worth the effort?
+1. Renaming some of these entities from what they are, to more closely align with the language used in the WM currently could be quite beneficial when interacting with readers of the WM and other stakeholders, but it’s hard to judge the effort of that refactor. Especially when considering some items of the WM are still being discussed and defined, perhaps this isn't worth the effort?
