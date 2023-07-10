@@ -161,7 +161,7 @@ The following columns have been added to this table:
   </tr>
   <tr>
     <th>draftPhaseReachedAt (timestamp)</th>
-    <td>Time when the test plan version was promoted to DRAFT (moved to the <a href="https://aria-at.w3.org/test-queue">Test Queue</a>)</td>
+    <td>Time when the test plan version was promoted to DRAFT (when it can first have runs being added to the <a href="https://aria-at.w3.org/test-queue">Test Queue</a>)</td>
   </tr>
   <tr>
     <th>candidatePhaseReachedAt (timestamp)</th>
