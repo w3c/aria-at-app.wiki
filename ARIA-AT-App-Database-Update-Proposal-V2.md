@@ -115,6 +115,11 @@ The following columns have been added to this table:
 - testPlanId (int)
 - phase (text)
 - hashedTests (text)
+- draftPhaseReachedAt (timestamp)
+- candidatePhaseReachedAt (timestamp)
+- recommendedPhaseTargetDate (timestamp)
+- recommendedPhaseReachedAt (timestamp)
+- archivedAt (timestamp)
 
 **Columns**
 
