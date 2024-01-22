@@ -13,7 +13,7 @@ _The most recent changes are based on discussions around [ARIA-AT App Update Pro
 
 ## Entity Relationship Diagram
 
-![ARIA-AT-App Database Diagram. Details on the entities and relationships follow this image.](https://github.com/w3c/aria-at-app/assets/7191577/d8825e03-f5ab-4ecf-a374-f4bba2d13f62)
+![ARIA-AT-App Database Diagram. Details on the entities and relationships follow this image.](https://github.com/w3c/aria-at-app/assets/7191577/c94af20b-615f-48e6-8d47-43c5a4147fbb)
 
 ## Entities
 
