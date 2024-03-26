@@ -40,4 +40,4 @@ An admin has elevated permissions to add and remove test plans from the test que
 
 ## Incident Reports
 
-- [2024-03-14 - system failed to automatically renew its own SSL certificate](incident-reports/2024-03-14-ssl-certificate-renewal)
+- [2024-03-14 - system failed to automatically renew its own SSL certificate](https://github.com/w3c/aria-at-app/wiki/2024-03-14-ssl-certificate-renewal)
