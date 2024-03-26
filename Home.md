@@ -37,3 +37,7 @@ A tester has permission to review and run test plans in the test queue and save 
 ### Admin
 
 An admin has elevated permissions to add and remove test plans from the test queue and public test reports.
+
+## Incident Reports
+
+- [2024-03-14 - system failed to automatically renew its own SSL certificate](incident-reports/2024-03-14-ssl-certificate-renewal.md)
