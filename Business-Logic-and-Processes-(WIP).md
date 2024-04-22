@@ -1,6 +1,6 @@
 # Overview
 
-As the ARIA-AT App grows, so does the various concepts, business logic and processes which may be performed while a user performs operations throughout the application. This document is meant to track those definitions and descriptions so they're better understood.
+As the ARIA-AT App grows, so does the various concepts which may or may not become business logic implementations and processes that could be performed while a user operates the application. This document is meant to track the business logic and processes' definitions and descriptions so they're better understood.
 
 The following documents may be referenced where relevant:
 * [Working Mode](https://github.com/w3c/aria-at/wiki/Working-Mode)
