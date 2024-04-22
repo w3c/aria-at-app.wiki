@@ -26,3 +26,7 @@ Recommended | VoiceOver for macOS | Safari
 Recommended | VoiceOver for macOS | Chrome
 
 _Extracted from https://github.com/w3c/aria-at-app/issues/648 (Required Reports Definition)_
+
+## Primary Test Plan Run
+
+An admin expects to be able to select a specific tester's Test Plan Run as the "primary" run when more than 1 testers are assigned to a Test Plan Report. This is done at the time a Test Plan Report is marked as final. What that indicates is that a testers' output for that specific Test Plan Report will always be shown over another testers' on the relevant reports pages when the connected Test Plan Version is updated to Candidate and Recommended.
