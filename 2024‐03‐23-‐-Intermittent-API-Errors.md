@@ -22,3 +22,5 @@ became more unstable when multiple admins were looking at the test queue.
 
 * [#983](https://github.com/w3c/aria-at-app/issues/983) - Initial issue that discovered root cause.
 * [#990](https://github.com/w3c/aria-at-app/pull/990) - Fix for connection limits
+* [#984](https://github.com/w3c/aria-at-app/issues/984)
+
