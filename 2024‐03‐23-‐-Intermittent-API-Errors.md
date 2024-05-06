@@ -24,3 +24,4 @@ became more unstable when multiple admins were looking at the test queue.
 * [#990](https://github.com/w3c/aria-at-app/pull/990) - Fix for connection limits
 * [#984](https://github.com/w3c/aria-at-app/issues/984)
 * [#1000](https://github.com/w3c/aria-at-app/pull/1000) - New status update UI reduces number of requests per active test (and hopefully results in more "complete" or "cancelled" test results)
+* [#1002](https://github.com/w3c/aria-at-app/issues/1002) - Automation job incomplete
