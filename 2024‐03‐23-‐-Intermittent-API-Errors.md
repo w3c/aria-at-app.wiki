@@ -1,6 +1,6 @@
 # Incident: Intermittent API errors
 
-Date: 2024-03-23 through 2024-04-??
+Date: 2024-03-23 through 2024-04-08
 
 ## Cause of error
 
