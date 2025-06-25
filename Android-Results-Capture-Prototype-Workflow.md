@@ -91,6 +91,8 @@ For users:
 1. How practical is this suggested workflow?
 2. What difficulties are there with this suggested workflow?
 
+Please add your feedback to this [Github issue](https://github.com/w3c/aria-at-app/issues/1444).
+
 For implementors:
 1. If this workflow is practical, identifying what can similarly be done for future iOS needs?
 2. How can we go about removing the need for extra touchpoints such as activating USB Debugging and local proxy needs?
