@@ -60,6 +60,7 @@ Please check if you have the following software installed in your Android device
 4. Some devices may have a "Use developer options" toggle at the top of this page. Make sure to enable that.
 5. Scroll down to the "Debugging" section.
 6. Toggle "USB debugging" on.
+    * Note: Some devices may have “USB debugging (Security Settings)”. Toggle that option on as well if present.
 7. A confirmation dialog will appear. Tap "OK" to confirm.
 
 ## Step 4: Connect to Your Computer
