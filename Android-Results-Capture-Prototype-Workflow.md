@@ -81,7 +81,9 @@ Please check if you have the following software installed in your Android device
 1. Paste the content currently on the connected computer's clipboard into the relevant output <textarea>
 
 The following screenshot shows the TalkBack utterances being displayed in a debug view on the Test Run page. It also shows the messages being received through the WebSocket in the Browser's Console:
-)
+
+![screenshot showing a snippet of captured TalkBack utterance on screen in Test Run page for alert example](https://github.com/user-attachments/assets/91cfdbc8-89d8-44a8-a75a-88ae75455de1)
+
 
 
 # Additional context
