@@ -72,14 +72,18 @@ Please check if you have the following software installed in your Android device
 ## Step 5: Testing the new workflow in the app 
 
 1. Navigate to the [Test Queue](https://aria-at-app-sandbox.bocoup.com/test-queue). 
-1. Under the Alert Example h2, expand the V25.04.29 disclosure.
+1. Under the Alert Example h2, expand the V25.04.29 disclosure and view the tests for TalkBack for Android + Chrome for Android.
+1. Download the zip corresponding to your operating system:
+    1. [Windows](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-windows.zip)
+    1. [macOS](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-macos.zip)
+1. Unzip and start the proxy using the included `start` script.
 1. Click the 'Open Test Page on Android Device' button:
    * This would enable TalkBack on the Android device
    * This would open the example test page in Google Chrome on the Android device
-   * This would immediately start a "listener" which waits for the "Run Test Setup"   button on the example test page to be activated.
-   * When the user activates the "Run Test Setup" button, as they move through the example with the instructed commands, the utterances from TalkBack are being captured through a web socket. When the user gets to the end of the example (which is also uttered) or the Android device's browser window is closed, the utterances would be copied to their connected computer's clipboard
+   * This would immediately start a "listener" which waits for the "Run Test Setup" button on the example test page to be activated.
+   * When the user activates the "Run Test Setup" button, as they move through the example with the instructed commands, the utterances from TalkBack are being captured through a web socket. When the user gets to the end of the example (which is also uttered) or the Android device's browser window is closed, the utterances would be copied to their connected computer's clipboard. The user can also copy the utterances directly with the "Copy utterances to clipboard" button from the 'Captured Utterances' section.
    * (Optional) Close the Android device's browser tab of the example page
-1. Paste the content currently on the connected computer's clipboard into the relevant output <textarea>
+1. Paste the content currently on the connected computer's clipboard into the relevant output `<textarea>`
 
 The following screenshot shows the TalkBack utterances being displayed in a debug view on the Test Run page. It also shows the messages being received through the WebSocket in the Browser's Console:
 
