@@ -73,7 +73,7 @@ Please check if you have the following software installed in your Android device
 
 1. Navigate to the [Test Queue](https://aria-at-app-sandbox.bocoup.com/test-queue). 
 1. Under the Alert Example h2, expand the V25.04.29 disclosure and view the tests for TalkBack for Android + Chrome for Android.
-1. Download the zip corresponding to your operating system:
+1. Download the local proxy zip for your operating system:
     1. [Windows](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-windows.zip)
     1. [macOS](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-macos.zip)
 1. Unzip and start the proxy using the included `start` script.
