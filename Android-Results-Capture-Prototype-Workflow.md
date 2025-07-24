@@ -67,6 +67,7 @@ Please check if you have the following software installed in your Android device
 
 1. Plug your device into your computer using a USB cable.
 2. You should see a prompt on your Android asking: "Allow USB debugging?"
+   * This may not appear until running the local proxy described below in Step 5
 3. Tap "Allow" and optionally check "Always allow from this computer if you don’t want to be prompted again.
 
 ## Step 5: Testing the new workflow in the app 
@@ -77,6 +78,20 @@ Please check if you have the following software installed in your Android device
     1. [Windows](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-windows.zip)
     1. [macOS](https://github.com/w3c/aria-at-app/releases/download/android-talkback-proxy-0.0.1/adb-proxy-macos.zip)
 1. Unzip and start the proxy using the included `start` script.
+   * `start.bat` on Windows. **(Note that you may have to allow permissions through Windows SmartScreen to continue on the first run by doing the following)**:
+      1. Open `start.bat`
+      2. On the pop-up which mentions "Windows protected your PC Microsoft Defender SmartScreen prevented an unrecognized app from starting. Running this app might put your PC at risk.", select "More Info"
+      3. Select "Run Anyway"
+      4. Another window titled "ADB Proxy for ARIA-AT Testing" may appear, requesting permission to open.
+      5. Select "Allow"
+   * `start.command` on macOS. **(Note that you may have to allow permissions through macOS' Privacy & Security settings to continue on the first run by doing the following)**:
+      1. Open `start.command`
+      2. If a prompt appears notifying you that the program is from an unknown developer, open System Settings
+      3. Go to Privacy & Security
+      4. Scroll down to the Security section
+      5. A message will be there which reads: "adb-proxy was blocked from use because it is now from an identified developer."
+      6. Select "Open Anyway"
+      7. Attempt to open it once again
 1. Click the 'Open Test Page on Android Device' button:
    * This would enable TalkBack on the Android device
    * This would open the example test page in Google Chrome on the Android device
