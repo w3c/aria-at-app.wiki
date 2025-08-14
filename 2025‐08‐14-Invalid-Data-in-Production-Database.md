@@ -104,7 +104,7 @@ This was never caught because it would only happen in the case of a *then-able* 
 
 [#1491](https://github.com/w3c/aria-at-app/pull/1491) ensures the *then-able* command is properly handled.
 
-### Migration to fix polluted results currently on production
+### Query to fix polluted results currently on production
 
 As of today (August 14, 2025), there are 2 known report submissions that were affected and have polluted to currently live data. These 2 items can be addressed in a one-off query without any further migration:
 
