@@ -42,3 +42,4 @@ An admin has elevated permissions to add and remove test plans from the test que
 
 - [2024-03-14 - system failed to automatically renew its own SSL certificate](https://github.com/w3c/aria-at-app/wiki/2024-03-14-ssl-certificate-renewal)
 - [2024-03-23 - Intermittent API errors](https://github.com/w3c/aria-at-app/wiki/2024%E2%80%9003%E2%80%9023-%E2%80%90-Intermittent-API-Errors)
+- [2025-08-14 - Invalid Data in Production Database](https://github.com/w3c/aria-at-app/wiki/2025%E2%80%9008%E2%80%9014-Invalid-Data-in-Production-Database)
